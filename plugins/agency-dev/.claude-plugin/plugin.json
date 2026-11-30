@@ -1,0 +1,9 @@
+{
+  "name": "agency-dev",
+  "version": "0.1.0",
+  "description": "87 agentes de desenvolvimento, segurança e testes do The Agency (msitarzewski/agency-agents, MIT), com o modelo de cada agente definido pela regra absoluta de modelos (Opus revisa e planeja, Sonnet programa, Haiku lê e mapeia).",
+  "author": { "name": "markdesenv" },
+  "homepage": "https://github.com/msitarzewski/agency-agents",
+  "license": "MIT",
+  "keywords": ["agents", "subagents", "engineering", "security", "testing", "agency-agents"]
+}

@@ -28,5 +28,14 @@ jobs:
             echo "ok: $f"
           done
 
+      - name: Conferir frontmatter dos agentes
+        run: |
+          for f in plugins/*/agents/*.md; do
+            [ -e "$f" ] || continue
+            head -1 "$f" | grep -qx -- '---' || { echo "sem frontmatter: $f"; exit 1; }
+            for k in name description model; do grep -q "^$k:" "$f" || { echo "sem $k: $f"; exit 1; }; done
+          done
+          echo "agentes ok"
+
       - name: ShellCheck
         run: shellcheck plugins/*/scripts/*.sh

@@ -13,7 +13,26 @@
       "description": "Instala, verifica e usa o FreeLLMAPI (gateway OpenAI/Anthropic-compatível que agrega planos gratuitos de vários provedores de LLM).",
       "version": "0.2.3",
       "license": "MIT",
-      "keywords": ["llm", "free-tier", "openai-compatible", "gateway", "freellmapi"]
+      "keywords": [
+        "llm",
+        "free-tier",
+        "openai-compatible",
+        "gateway",
+        "freellmapi"
+      ]
+    },
+    {
+      "name": "agency-dev",
+      "source": "./plugins/agency-dev",
+      "description": "87 agentes de desenvolvimento, segurança e testes do The Agency (agency-agents), com modelo Opus/Sonnet/Haiku por tarefa.",
+      "version": "0.1.0",
+      "license": "MIT",
+      "keywords": [
+        "agents",
+        "engineering",
+        "security",
+        "testing"
+      ]
     }
   ]
 }
