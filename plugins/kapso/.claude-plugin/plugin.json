@@ -1,0 +1,9 @@
+{
+  "name": "kapso",
+  "version": "0.1.0",
+  "description": "Conecta o Claude Code ao MCP oficial da Kapso (WhatsApp Cloud API, parceira oficial da Meta) para atendimento ao cliente, com login pelo navegador (sem chave no arquivo) e regras de aprovação antes de enviar mensagens ou mudar configuração.",
+  "author": { "name": "markdesenv" },
+  "homepage": "https://docs.kapso.ai/docs/whatsapp/mcp",
+  "license": "MIT",
+  "keywords": ["whatsapp", "kapso", "atendimento", "mcp", "meta"]
+}

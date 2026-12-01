@@ -8,6 +8,7 @@ Marketplace de plugins do Claude Code mantido por **markdesenv**.
 |---|---|
 | [`freellmapi`](plugins/freellmapi) | Instala, verifica e usa o [FreeLLMAPI](https://github.com/tashfeenahmed/freellmapi): um gateway local, compatível com OpenAI e Anthropic, que junta os planos gratuitos de vários provedores de LLM com fallback automático. |
 | [`agency-dev`](plugins/agency-dev) | 87 agentes de desenvolvimento, segurança e testes do [The Agency](https://github.com/msitarzewski/agency-agents) (MIT), com o modelo de cada um definido pela regra Opus/Sonnet/Haiku. `/plugin install agency-dev@markdesenv-plugins` |
+| [`kapso`](plugins/kapso) | Liga o Claude Code ao MCP oficial da [Kapso](https://docs.kapso.ai/docs/whatsapp/mcp) (WhatsApp) para atendimento ao cliente, com login pelo navegador e aprovação antes de qualquer envio. `/plugin install kapso@markdesenv-plugins` |
 
 ## Instalação
 
