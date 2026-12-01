@@ -33,6 +33,19 @@
         "security",
         "testing"
       ]
+    },
+    {
+      "name": "kapso",
+      "source": "./plugins/kapso",
+      "description": "MCP oficial da Kapso (WhatsApp) para atendimento ao cliente, com login pelo navegador e aprovação antes de enviar.",
+      "version": "0.1.0",
+      "license": "MIT",
+      "keywords": [
+        "whatsapp",
+        "kapso",
+        "atendimento",
+        "mcp"
+      ]
     }
   ]
 }
